@@ -1,4 +1,4 @@
-Kali MCP Server 使用指南
+Kali MCP Server — 企业增强版 v5.1
 
 这是一个基于 FastMCP 框架的 Kali Linux 工具服务器，将系统工具暴露为 MCP (Model Context Protocol) 接口，方便 AI 助手调用。
 
